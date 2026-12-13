@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aymen Batterie | عالم البطاريات - طاقة تدفعك للأمام</title>
+  <meta name="description" content="Aymen Batterie - عالم البطاريات. توصيل وتركيب بطاريات السيارات في المنزل والمحل بالرغاية والجزائر العاصمة 24/24. بطاريات أصلية 100%، AGM وهجينة، وشواحن ذكية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-black: #09090b;
+      --bg-dark: #111115;
+      --bg-card: #17171d;
+      --bg-card-hover: #1e1e26;
+      --gold: #f5b700;
+      --gold-bright: #ffd000;
+      --gold-dark: #c99200;
+      --gold-soft: rgba(245, 183, 0, 0.14);
+      --border-gold: rgba(245, 183, 0, 0.28);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --text-main: #ffffff;
+      --text-muted: #b4b4c0;
+      --whatsapp: #22c55e;
+      --whatsapp-dark: #16a34a;
+      --radius: 18px;
+      --shadow-gold: 0 12px 35px rgba(245, 183, 0, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-black);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Top Header & Custom Logo */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(9, 9, 11, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #1e1c14, #0d0d10);
+      border: 1.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 20px rgba(245, 183, 0, 0.25);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      color: var(--text-main);
+      text-transform: uppercase;
+    }
+
+    .brand-title span {
+      color: var(--gold);
+    }
+
+    .brand-sub {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 9px 15px;
+      border-radius: 50px;
+      box-shadow: 0 4px 16px rgba(245, 183, 0, 0.3);
+      transition: transform 0.2s ease;
+      direction: ltr;
+    }
+
+    .header-phone:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 36px 0 48px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(245, 183, 0, 0.18), transparent 42%),
+        radial-gradient(circle at 15% 80%, rgba(245, 183, 0, 0.1), transparent 40%),
+        linear-gradient(180deg, #0d0d11 0%, #09090b 100%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      background: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+
+    .hero-headline {
+      font-size: 2.3rem;
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero-headline .highlight {
+      color: var(--gold-bright);
+      display: inline-block;
+    }
+
+    .tagline-ribbon {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 6px 16px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      margin-bottom: 22px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn-gold {
+      flex: 1;
+      min-width: 160px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 13px 20px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 183, 0, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(245, 183, 0, 0.35);
+    }
+
+    .btn-wa {
+      flex: 1;
+      min-width: 160px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 13px 20px;
+      border-radius: 14px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-wa:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .trust-badges {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .trust-icon {
+      color: var(--gold);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* Quick Quote Form Card */
+    .quote-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow-gold);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .quote-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 50px;
+    }
+
+    .quote-card h2 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .quote-card h2 span {
+      color: var(--gold);
+    }
+
+    .quote-card p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 13px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #e4e4ec;
+    }
+
+    .form-control {
+      width: 100%;
+      background: #0d0d11;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.94rem;
+      padding: 11px 14px;
+      border-radius: 12px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Sections General */
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-kicker {
+      color: var(--gold);
+      font-size: 0.88rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* Special Categories Strip (From Poster) */
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .cat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 18px 14px;
+      text-align: center;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .cat-card:hover {
+      transform: translateY(-4px);
+      background: var(--bg-card-hover);
+    }
+
+    .cat-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 10px;
+      border-radius: 14px;
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+    }
+
+    .cat-card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .cat-card p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Batteries Catalog */
+    .batteries-section {
+      background: var(--bg-dark);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .batteries-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .bat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .bat-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+
+    .bat-top {
+      background: linear-gradient(145deg, #1b1912, #101014);
+      padding: 24px 16px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-gold);
+      position: relative;
+    }
+
+    .bat-tag {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .bat-ah {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--gold-bright);
+      direction: ltr;
+      letter-spacing: 0.5px;
+    }
+
+    .bat-body {
+      padding: 18px 16px;
+      text-align: center;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bat-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .bat-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .bat-price {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .btn-order-bat {
+      width: 100%;
+      background: transparent;
+      border: 1.5px solid var(--gold);
+      color: var(--gold-bright);
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 10px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-order-bat:hover {
+      background: var(--gold);
+      color: #09090b;
+    }
+
+    /* Services & Why Us */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-right: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .srv-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .service-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Coverage & Location */
+    .coverage-box {
+      background: linear-gradient(145deg, #16161c, #101014);
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+
+    .communes-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+      margin: 20px 0 24px;
+    }
+
+    .commune-pill {
+      background: #0d0d11;
+      border: 1px solid rgba(245, 183, 0, 0.35);
+      color: #f4f4f8;
+      padding: 7px 15px;
+      border-radius: 50px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .commune-pill:hover,
+    .commune-pill.active {
+      background: var(--gold);
+      color: #09090b;
+      border-color: var(--gold);
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      transition: background 0.2s ease;
+    }
+
+    .map-btn:hover {
+      background: var(--gold-soft);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 800;
+      padding: 16px 18px;
+      text-align: right;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .faq-arrow {
+      color: var(--gold);
+      transition: transform 0.25s ease;
+      font-size: 0.9rem;
+    }
+
+    .faq-item.open .faq-arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 18px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 180px;
+      padding-bottom: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: #060608;
+      border-top: 1px solid var(--border-gold);
+      padding: 32px 0 90px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .footer-info {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    .footer-phone {
+      display: inline-block;
+      color: var(--gold-bright);
+      font-size: 1.25rem;
+      font-weight: 900;
+      direction: ltr;
+      margin-bottom: 14px;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      color: #71717a;
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 999;
+      background: var(--whatsapp);
+      color: #ffffff;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 25px rgba(34, 197, 94, 0.45);
+      transition: transform 0.2s ease;
+    }
+
+    .floating-wa:hover {
+      transform: scale(1.08);
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-headline {
+        font-size: 1.85rem;
+      }
+      .trust-badges {
+        grid-template-columns: 1fr;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with Custom SVG Logo -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="brand-logo">
+        <div class="logo-badge" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="10" width="28" height="19" rx="4" stroke="#F5B700" stroke-width="2.4" fill="#17171D"/>
+            <rect x="9" y="6" width="5" height="4" rx="1.2" fill="#FFD000"/>
+            <rect x="22" y="6" width="5" height="4" rx="1.2" fill="#FFD000"/>
+            <path d="M19.5 13L13.5 20.5H18L16.5 26L22.5 18.5H18L19.5 13Z" fill="#FFD000"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">AYMEN <span>BATTERIE</span></span>
+          <span class="brand-sub">عالم البطاريات • 24/24</span>
+        </div>
+      </a>
+
+      <a href="tel:0793313640" class="header-phone">
+        <span>0793 31 36 40</span>
+        <span>📞</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>متوفرون 24/24 • الرغاية والجزائر العاصمة</span>
+        </div>
+
+        <h1 class="hero-headline">
+          طاقة تدفعك <span class="highlight">للأمام ⚡</span><br />
+          بطارية سيارتك عندك في الحين
+        </h1>
+
+        <div class="tagline-ribbon">
+          بطاريات أصلية 100%... أداء قوي... عمر أطول
+        </div>
+
+        <p class="hero-desc">
+          كل ما تحتاجه سيارتك تحت سقف واحد في <strong>Aymen Batterie</strong>. نوصّل ونركّب لك البطارية المناسبة في المنزل، العمل، أو أي مكان تتعطل فيه، مع فحص مجاني للدينامو.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:0793313640" class="btn-gold">
+            <span>📞 اتصل الآن</span>
+          </a>
+          <a href="https://wa.me/213793313640?text=السلام%20عليكم%20Aymen%20Batterie،%20أحتاج%20بطارية%20لسيارتي" target="_blank" rel="noopener" class="btn-wa">
+            <span>💬 واتساب مباشر</span>
+          </a>
+        </div>
+
+        <div class="trust-badges">
+          <div class="trust-item">
+            <span class="trust-icon">✔</span>
+            <span>منتجات أصلية 100% ومضمونة</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">⚡</span>
+            <span>تدخل سريع 7 أيام على 7 (24/24)</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">🔧</span>
+            <span>استشارة وتركيب احترافي</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">💵</span>
+            <span>السعر قبل التنقل والدفع عند التركيب</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quote Request Form -->
+      <div class="quote-card" id="order-form">
+        <span class="quote-badge">رد فوري</span>
+        <h2>اطلب <span>تسعيرة بطاريتك</span></h2>
+        <p>اترك معلومات سيارتك وسنرد عليك فوراً بالسعر والنوع الأنسب.</p>
+
+        <form id="batteryForm">
+          <div class="form-group">
+            <label for="carModel">نوع السيارة، الموديل والسنة *</label>
+            <input type="text" id="carModel" class="form-control" placeholder="مثال: Renault Symbol 2018 / Golf 7" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="commune">البلدية / المنطقة *</label>
+              <select id="commune" class="form-control" required>
+                <option value="">اختر منطقتك</option>
+                <option value="الرغاية (Réghaïa)">الرغاية (Réghaïa)</option>
+                <option value="الرويبة (Rouïba)">الرويبة (Rouïba)</option>
+                <option value="بودواو">بودواو</option>
+                <option value="برج البحري">برج البحري</option>
+                <option value="برج الكيفان">برج الكيفان</option>
+                <option value="باب الزوار">باب الزوار</option>
+                <option value="الدار البيضاء">الدار البيضاء</option>
+                <option value="الحراش">الحراش</option>
+                <option value="القبة / حسين داي">القبة / حسين داي</option>
+                <option value="الجزائر الوسطى">الجزائر الوسطى</option>
+                <option value="حيدرة / بن عكنون">حيدرة / بن عكنون</option>
+                <option value="الشراقة / دالي إبراهيم">الشراقة / دالي إبراهيم</option>
+                <option value="بلدية أخرى في العاصمة">بلدية أخرى في العاصمة</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="batteryCapacity">السعة المطلوبة (اختياري)</label>
+              <select id="batteryCapacity" class="form-control">
+                <option value="لا أعرف (اقترحوا لي)">لا أعرف (اقترحوا لي)</option>
+                <option value="45 Ah">45 Ah - سيارات صغيرة</option>
+                <option value="60 Ah">60 Ah - صغيرة ومتوسطة</option>
+                <option value="70-74 Ah">70-74 Ah - كبيرة ومازوت</option>
+                <option value="80-95 Ah">80-95 Ah - SUV و 4x4</option>
+                <option value="100 Ah">100 Ah - شاحنات خفيفة</option>
+                <option value="AGM / Start-Stop">AGM / هجينة (Start-Stop)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">الاسم *</label>
+              <input type="text" id="clientName" class="form-control" placeholder="اسمك الكريم" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone">رقم الهاتف *</label>
+              <input type="tel" id="clientPhone" class="form-control" placeholder="05 / 06 / 07 XX XX XX" required />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-gold" style="width: 100%; margin-top: 6px;">
+            <span>⚡ أرسل الطلب عبر واتساب الآن</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Categories (Inspired by Aymen Batterie Poster) -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">عالم البطاريات</span>
+        <h2 class="section-title">كل ما تحتاجه سيارتك... تحت سقف واحد</h2>
+        <p class="section-subtitle">تشكيلة متنوعة تناسب جميع أنواع السيارات الحديثة والكلاسيكية بضمان حقيقي.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="cat-card">
+          <div class="cat-icon">🔋</div>
+          <h3>بطاريات السيارات</h3>
+          <p>ماركات عالمية أصلية (ATTLASBX وغيرها) لجميع المحركات.</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">⚡</div>
+          <h3>بطاريات AGM وهجينة</h3>
+          <p>مخصصة للسيارات المزودة بنظام Start-Stop والتجهيزات الحديثة.</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🔌</div>
+          <h3>شواحن ومحافظ ذكية</h3>
+          <p>أجهزة شحن وحفاظ على طاقة البطارية بأعلى كفاءة.</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🚚</div>
+          <h3>توصيل سريع للمناطق</h3>
+          <p>انطلاقاً من الرغاية نحو كل بلديات الجزائر العاصمة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Batteries Catalog -->
+  <section class="batteries-section" id="batteries">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">تشكيلة متنوعة</span>
+        <h2 class="section-title">اختر البطارية المناسبة لسيارتك</h2>
+        <p class="section-subtitle">ما راكش متأكد من السعة؟ اضغط على "اطلب الآن" أو أرسل لنا نوع سيارتك.</p>
+      </div>
+
+      <div class="batteries-grid">
+        <div class="bat-card">
+          <div class="bat-top">
+            <span class="bat-tag">أصلية 100%</span>
+            <div class="bat-ah">45 Ah</div>
+          </div>
+          <div class="bat-body">
+            <div>
+              <div class="bat-title">بطارية 45 أمبير</div>
+              <div class="bat-desc">السيارات الصغيرة والاقتصادية</div>
+            </div>
+            <div>
+              <div class="bat-price">السعر عند الطلب</div>
+              <button class="btn-order-bat" onclick="selectBattery('45 Ah')">اطلب الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bat-card">
+          <div class="bat-top">
+            <span class="bat-tag">الأكثر طلباً</span>
+            <div class="bat-ah">60 Ah</div>
+          </div>
+          <div class="bat-body">
+            <div>
+              <div class="bat-title">بطارية 60 أمبير</div>
+              <div class="bat-desc">السيارات الصغيرة والمتوسطة</div>
+            </div>
+            <div>
+              <div class="bat-price">السعر عند الطلب</div>
+              <button class="btn-order-bat" onclick="selectBattery('60 Ah')">اطلب الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bat-card">
+          <div class="bat-top">
+            <span class="bat-tag">أداء عالي</span>
+            <div class="bat-ah">70 Ah</div>
+          </div>
+          <div class="bat-body">
+            <div>
+              <div class="bat-title">بطارية 70-74 أمبير</div>
+              <div class="bat-desc">السيارات الكبيرة ومحركات المازوت</div>
+            </div>
+            <div>
+              <div class="bat-price">السعر عند الطلب</div>
+              <button class="btn-order-bat" onclick="selectBattery('70-74 Ah')">اطلب الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bat-card">
+          <div class="bat-top">
+            <span class="bat-tag">قوة تشغيل</span>
+            <div class="bat-ah">95 Ah</div>
+          </div>
+          <div class="bat-body">
+            <div>
+              <div class="bat-title">بطارية 80-95 أمبير</div>
+              <div class="bat-desc">سيارات SUV و 4x4</div>
+            </div>
+            <div>
+              <div class="bat-price">السعر عند الطلب</div>
+              <button class="btn-order-bat" onclick="selectBattery('80-95 Ah')">اطلب الآن</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bat-card">
+          <div class="bat-top">
+            <span class="bat-tag">عمر أطول</span>
+            <div class="bat-ah">100 Ah</div>
+          </div>
+          <div class="bat-body">
+            <div>
+              <div class="bat-title">بطارية 100 أمبير +</div>
+              <div class="bat-desc">الشاحنات الخفيفة والمركبات النفعية</div>
+            </div>
+            <div>
+              <div class="bat-price">السعر عند الطلب</div>
+              <button class="btn-order-bat" onclick="selectBattery('100 Ah')">اطلب الآن</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">خدماتنا</span>
+        <h2 class="section-title">خدمة احترافية في المحل أو في عين المكان</h2>
+        <p class="section-subtitle">سواء كانت البطارية ضعيفة أو متوقفة تماماً، نتكفل بكل شيء بسرعة وشفافية.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="srv-icon">🚚</div>
+          <div>
+            <h3>التوصيل السريع إلى المنزل أو العمل</h3>
+            <p>نجيبولك البطارية المناسبة لسيارتك وين ما كنت في الرغاية وضواحي الجزائر العاصمة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="srv-icon">🔧</div>
+          <div>
+            <h3>التركيب في عين المكان خلال 15 دقيقة</h3>
+            <p>نزع البطارية القديمة وتركيب الجديدة باحترافية مع الحفاظ على إعدادات السيارة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="srv-icon">⚡</div>
+          <div>
+            <h3>فحص البطارية والدينامو مجاناً</h3>
+            <p>نتأكدوا بلي المشكل من البطارية فعلاً باش ما تبدلش قطعة بلا فائدة.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="srv-icon">♻️</div>
+          <div>
+            <h3>استرجاع البطارية القديمة</h3>
+            <p>نسترجع بطاريتك القديمة لإعادة تدويرها بطريقة آمنة ونظيفة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coverage & Google Maps Location -->
+  <section style="padding-top: 10px;">
+    <div class="container">
+      <div class="coverage-box">
+        <span class="section-kicker">وين نخدمو</span>
+        <h2 class="section-title">الرغاية والجزائر العاصمة وضواحيها</h2>
+        <p class="section-subtitle">مقرنا في الرغاية (W122) وفريقنا يتنقل إليك 24/24 في كل البلديات المجاورة. اضغط على بلديتك لاختيارها في الطلب:</p>
+
+        <div class="communes-wrap">
+          <span class="commune-pill" onclick="selectCommune('الرغاية (Réghaïa)', this)">الرغاية</span>
+          <span class="commune-pill" onclick="selectCommune('الرويبة (Rouïba)', this)">الرويبة</span>
+          <span class="commune-pill" onclick="selectCommune('بودواو', this)">بودواو</span>
+          <span class="commune-pill" onclick="selectCommune('برج البحري', this)">برج البحري</span>
+          <span class="commune-pill" onclick="selectCommune('برج الكيفان', this)">برج الكيفان</span>
+          <span class="commune-pill" onclick="selectCommune('باب الزوار', this)">باب الزوار</span>
+          <span class="commune-pill" onclick="selectCommune('الدار البيضاء', this)">الدار البيضاء</span>
+          <span class="commune-pill" onclick="selectCommune('الحراش', this)">الحراش</span>
+          <span class="commune-pill" onclick="selectCommune('القبة / حسين داي', this)">القبة</span>
+          <span class="commune-pill" onclick="selectCommune('الجزائر الوسطى', this)">الجزائر الوسطى</span>
+          <span class="commune-pill" onclick="selectCommune('حيدرة / بن عكنون', this)">حيدرة</span>
+          <span class="commune-pill" onclick="selectCommune('الشراقة / دالي إبراهيم', this)">الشراقة</span>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=P8JV%2BGWH+Aymen+batterie,+W122,+Réghaïa,+Algérie" target="_blank" rel="noopener" class="map-btn">
+          <span>📍 موقع محل Aymen Batterie على الخريطة (Réghaïa)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">أسئلة شائعة</span>
+        <h2 class="section-title">عندك سؤال؟</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>كيفاش نعرف البطارية اللي تلزمني؟</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            ما عليك غير ترسل لنا نوع سيارتك وسنة الصنع أو تبعث صورة للبطارية القديمة عبر واتساب، ونعطوك السعة والنوع المناسب بدقة.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>شحال يدوم التوصيل والتركيب؟</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            نوصل إليك في أسرع وقت حسب موقعك (خاصة في الرغاية، الرويبة وشرق العاصمة)، وعملية الفحص والتركيب لا تتجاوز 15 دقيقة.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>هل البطاريات أصلية ومضمونة؟</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            نعم، جميع البطاريات جديدة وأصلية 100% ومرفقة بضمان رسمي لتمنحك أداءً قوياً وعمراً أطول.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>كيفاش نخلص؟</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            نعلمك بالسعر النهائي قبل التنقل، والدفع يكون نقداً عند استلام وتركيب البطارية والتأكد من اشتغال السيارة بنجاح.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-brand">
+        <strong style="font-size: 1.25rem; letter-spacing: 0.5px;">AYMEN <span style="color: var(--gold);">BATTERIE</span></strong>
+      </div>
+      <p class="footer-info">عالم البطاريات • توصيل وتركيب بطاريات السيارات 24/24 — الرغاية والجزائر العاصمة</p>
+      <a href="tel:0793313640" class="footer-phone">📞 0793 31 36 40</a>
+      <p class="copyright">© 2026 Aymen Batterie — جودة... أداء يدوم ⚡</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/213793313640?text=السلام%20عليكم%20Aymen%20Batterie،%20أريد%20الاستفسار%20عن%20بطارية%20سيارة" target="_blank" rel="noopener" class="floating-wa" aria-label="تواصل عبر واتساب">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Submit Form to WhatsApp
+    document.getElementById('batteryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const car = document.getElementById('carModel').value.trim();
+      const commune = document.getElementById('commune').value;
+      const capacity = document.getElementById('batteryCapacity').value;
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+
+      const message =
+        `السلام عليكم Aymen Batterie ⚡%0A` +
+        `أريد طلب تسعيرة بطارية:%0A` +
+        `• *الاسم:* ${name}%0A` +
+        `• *الهاتف:* ${phone}%0A` +
+        `• *السيارة:* ${car}%0A` +
+        `• *البلدية:* ${commune}%0A` +
+        `• *السعة المطلوبة:* ${capacity}`;
+
+      window.open(`https://wa.me/213793313640?text=${message}`, '_blank');
+    });
+
+    // Select Battery Card -> Scroll to Form
+    function selectBattery(capacity) {
+      const select = document.getElementById('batteryCapacity');
+      select.value = capacity;
+      document.getElementById('order-form').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('carModel').focus();
+    }
+
+    // Select Commune Pill -> Scroll to Form
+    function selectCommune(communeName, el) {
+      document.querySelectorAll('.commune-pill').forEach(p => p.classList.remove('active'));
+      el.classList.add('active');
+      const select = document.getElementById('commune');
+      select.value = communeName;
+      document.getElementById('order-form').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Toggle FAQ
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
